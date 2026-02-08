@@ -1,0 +1,36 @@
+[
+  {
+    "roomNo": "12",
+    "voterName": "Ram Prasad",
+    "relativeName": "Shyam Prasad",
+    "gender": "Male",
+    "age": 45,
+    "adharNumber": "",
+    "isVerified": false,
+    "maskedAdhar": "",
+    "isUpdated": false
+  },
+  {
+    "roomNo": "12",
+    "voterName": "Rahul",
+    "relativeName": "Prasad",
+    "gender": "Male",
+    "age": 45,
+    "adharNumber": "",
+    "isVerified": false,
+    "maskedAdhar": "",
+    "isUpdated": false
+  },
+  {
+    "roomNo": "30",
+    "voterName": "Manku",
+    "relativeName": "Mahavir",
+    "gender": "Male",
+    "age": 30,
+    "adharNumber": "963852741741",
+    "maskedAdhar": "",
+    "isVerified": false,
+    "isUpdated": false,
+    "id": 1770564042959
+  }
+]
